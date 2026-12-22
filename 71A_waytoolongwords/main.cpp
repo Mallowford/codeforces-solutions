@@ -8,10 +8,11 @@
 int main() {
     int numInputs = 0;
     std::cin >> numInputs;
+    std::cin.ignore();
     std::cin.clear();
     std::string word;
     
-    for (int i = 0; i <= numInputs; i++) {
+    for (int i = 0; i < numInputs; i++) {
         std::getline(std::cin, word);
         unsigned int n = word.size();
         if (n > 10) {
