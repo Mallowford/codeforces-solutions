@@ -1,3 +1,8 @@
+// Problem: A. Watermelon
+// time limit per test: 1 second
+// memory limit per test: 64 megabytes
+// https://codeforces.com/problemset/problem/4/A
+
 #include <iostream>
 
 int main () {
