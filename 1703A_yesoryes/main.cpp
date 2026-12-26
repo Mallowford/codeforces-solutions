@@ -20,4 +20,6 @@ int main() {
 
         std::cout << ((word == "yes") ? "YES" : "NO") << "\n";
     };
+
+    return 0;
 };
